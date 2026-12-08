@@ -2,6 +2,7 @@
 
 FEATURES: list[str] = [
     "core",
+    "theta",
     "epsilon",
     "zeta",
     "delta",
