@@ -5,9 +5,9 @@ components:
   path: .
   toolchain:
     image: agentsphere/sandbox-polyglot
-    kind: python
   verify:
   - pytest -q
+  - pytest -q tests/test_alpha.py
   artifacts_ignore:
   - __pycache__/
   - '*.pyc'
