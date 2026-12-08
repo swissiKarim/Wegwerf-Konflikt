@@ -20,6 +20,7 @@ components:
   - pytest -q tests/test_lambda.py
   - pytest -q tests/test_mu.py
   - pytest -q tests/test_nu.py
+  - pytest -q tests/test_xi.py
   artifacts_ignore:
   - __pycache__/
   - '*.pyc'
