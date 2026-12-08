@@ -14,6 +14,7 @@ components:
   - pytest -q tests/test_zeta.py
   - pytest -q tests/test_epsilon.py
   - pytest -q tests/test_theta.py
+  - pytest -q tests/test_eta.py
   artifacts_ignore:
   - __pycache__/
   - '*.pyc'
