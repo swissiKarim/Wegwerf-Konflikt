@@ -7,6 +7,7 @@ components:
     image: agentsphere/sandbox-polyglot
   verify:
   - pytest -q --junitxml=.agentsphere/reports/junit.xml
+  - pytest -q tests/test_gamma.py
   - pytest -q tests/test_alpha.py
   - pytest -q tests/test_beta.py
   artifacts_ignore:
