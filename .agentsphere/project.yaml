@@ -17,6 +17,7 @@ components:
   - pytest -q tests/test_eta.py
   - pytest -q tests/test_iota.py
   - pytest -q tests/test_kappa.py
+  - pytest -q tests/test_lambda.py
   artifacts_ignore:
   - __pycache__/
   - '*.pyc'
