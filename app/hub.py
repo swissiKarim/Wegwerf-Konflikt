@@ -2,4 +2,5 @@
 
 FEATURES: list[str] = [
     "core",
+    "alpha",
 ]
